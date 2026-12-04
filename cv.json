@@ -1,0 +1,375 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Juan Pérez Gallardo",
+    "label": "Senior Staff Site Reliability Engineer (SRE) | Infrastructure Architect",
+    "email": "jpgallardo@gmail.com",
+    "url": "https://jpgalla.github.io",
+    "summary": "Senior Staff Site Reliability Engineer and Infrastructure Architect with over 20 years of experience designing secure, resilient, and large-scale compute environments. Currently driving the engineering and reliability strategy for a high-stakes greenfield product, focusing on advanced observability, AI-driven automation, and infrastructure operations from bare metal to the application layer.\n\nI specialize in translating complex architectural challenges into stable, scalable solutions. By merging foundational systems knowledge (Linux/Networking) with modern automation and AI ecosystems (CUDA, PyTorch), I build high-performance distributed clusters and self-healing systems. Beyond technical execution, I bring a highly analytical mindset to legacy challenges, leveraging human creativity, lateral thinking, and strategic foresight to architect innovative solutions that transcend automated approaches.",
+    "location": {
+      "countryCode": "ES",
+      "region": "Spain"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "jpgalla",
+        "url": "https://github.com/jpgalla"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "juanperezgallardo",
+        "url": "https://www.linkedin.com/in/juanperezgallardo"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Netskope",
+      "position": "Sr. Staff DevOps Engineer",
+      "location": "Remote",
+      "startDate": "2025",
+      "summary": "Driving the infrastructure architecture and site reliability strategy for a mission-critical greenfield product, spearheading its foundational integration into Netskope's globally distributed NewEdge network.",
+      "highlights": [
+        "Global Infrastructure & Lifecycle: Orchestrating the architectural integration and lifecycle management of new product services into the Netskope NewEdge private cloud, automating deployments and scaling within a highly distributed Kubernetes ecosystem.",
+        "Reliability & Automation: Developing infrastructure automation and tooling (Python/Go) to enhance system resilience, enabling self-healing mechanisms and reducing manual operational overhead during service or hardware degradations.",
+        "Advanced Observability: Designing a high-fidelity monitoring stack (Prometheus, Grafana) to define strict SLOs, proactively detect anomalies, and drive latency optimization initiatives across edge workloads."
+      ]
+    },
+    {
+      "name": "SNGULAR",
+      "position": "Cloud Architect, DevOps, SRE",
+      "location": "Remote",
+      "startDate": "2021",
+      "endDate": "2025",
+      "summary": "Served as a Lead Site Reliability Engineer and Architect for high-profile clients in banking and blockchain sectors, designing scalable cloud-native ecosystems and driving the adoption of SRE best practices.",
+      "highlights": [
+        "AI & Compute Architecture: Re-engineered legacy platforms into resilient Kubernetes clusters, optimizing resource scheduling for Machine Learning workloads, Convolutional Neural Networks (CNNs), and GPU-accelerated computing (CUDA, PyTorch).",
+        "CI/CD & GitOps: Designed and maintained continuous integration and delivery (CI/CD) pipelines across multiple platforms (Jenkins, GitHub Actions, GitLab CI, Bitbucket Pipelines), enabling zero-downtime deployments and reducing operating costs by 50%.",
+        "Infrastructure as Code (IaC): Architected modular, idempotent infrastructure libraries using Terraform and Ansible, standardizing deployments across multi-cloud environments (AWS/GCP) and reducing provisioning latency by 40%.",
+        "Security & Observability: Designed an automated Policy-as-Code governance framework ensuring strict compliance (CIS, NIST), and overhauled the telemetry stack (Prometheus, Grafana) to track SLOs, accelerating incident resolution."
+      ]
+    },
+    {
+      "name": "Accenture",
+      "position": "Cloud Transformation & Architect Associate Manager",
+      "location": "Remote",
+      "startDate": "2020",
+      "endDate": "2021",
+      "summary": "Led technical strategy and cloud architecture for enterprise-level digital transformation projects, focusing on reliability, scalability, and operational excellence across multi-cloud environments.",
+      "highlights": [
+        "Enterprise Cloud Migration: Orchestrated complex migrations of mission-critical applications to AWS, Azure, and GCP, executing zero-downtime cutover strategies and ensuring strict data integrity.",
+        "Reliability Architecture: Defined and enforced engineering standards based on the Well-Architected Framework, improving system fault tolerance and security posture across distributed environments.",
+        "Capacity Planning & Optimization: Led resource optimization initiatives for multi-cloud infrastructures, balancing performance requirements with cost efficiency through rigorous capacity planning and auto-scaling strategies.",
+        "Technical Leadership: Directed the technical assessment of legacy infrastructures, translating high-level business goals into concrete, scalable architectural blueprints and trusted engineering roadmaps."
+      ]
+    },
+    {
+      "name": "WhiteBearSolutions",
+      "position": "Tech Lead & Senior Solution Architect",
+      "location": "Remote",
+      "startDate": "2006",
+      "endDate": "2020",
+      "summary": "Played a pivotal role in the engineering and delivery of Linux-based appliances. Evolved from hands-on systems administration to leading technical operations for mission-critical, high-performance environments.",
+      "highlights": [
+        "Bare Metal & Virtualization: Executed bare-metal installations of server racks and networking equipment, administering enterprise virtualization platforms (VMware, KVM, Proxmox) for large-scale deployments.",
+        "High-Throughput / Distributed Storage: Architected and deployed high-performance cluster projects utilizing distributed file systems (Lustre, GFS, ZFS) and enterprise SAN/NAS hardware (NetApp) to guarantee data durability and I/O efficiency.",
+        "Linux & Network Internals: Performed deep systems troubleshooting bottom-up, including kernel tuning, sockets optimization, and network hardening (iptables, firewalld, Wireshark) to ensure the performance and security of proprietary appliances.",
+        "Site Reliability & Ops: Directed the Managed Services division, establishing on-call rotations and acting as the final escalation point for complex outages affecting infrastructure and storage subsystems.",
+        "Identity Management (IAM): Designed and deployed large-scale directory services and authentication architectures (OpenLDAP, Kerberos, SAML), standardizing access control across heterogeneous networks."
+      ]
+    },
+    {
+      "name": "Mecalux",
+      "position": "System and Network Security Administrator",
+      "location": "Barcelona",
+      "startDate": "2003",
+      "endDate": "2006",
+      "summary": "Administered complex, heterogeneous IT environments for a global industrial leader. Laid the groundwork for a career in reliability by managing critical network infrastructure and data systems across international locations.",
+      "highlights": [
+        "Multi-OS Systems Administration: Managed and secured a diverse fleet of servers including Unix, Solaris, Linux, and Windows, ensuring high availability for industrial warehouse management systems (WMS).",
+        "Database Administration (DBA): Performed database maintenance and tuning for Oracle and MySQL clusters, optimizing query performance and establishing robust backup/recovery strategies.",
+        "Network Engineering: Designed and maintained secure network topologies, implementing encrypted VPNs, routing protocols, and firewall rules to protect sensitive corporate data across global offices.",
+        "Security Implementation: Defined and enforced corporate security policies for remote access and data transmission, ensuring compliance and data integrity in a distributed environment."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universitat Oberta de Catalunya (UOC)",
+      "studyType": "Bachelor of Science (B.S.), Computer Engineering",
+      "area": "B.S. Computer Engineering",
+      "courses": [
+        "Key Coursework: Achieved High Distinction (A+) in Graph Theory, Complexity Analysis, and Computer Fundamentals. Strong focus on algorithmic efficiency.",
+        "Bachelor Thesis: AI Agents in Offensive Security (https://hdl.handle.net/10609/152174)"
+      ]
+    },
+    {
+      "institution": "Tiempos Modernos",
+      "studyType": "Associate Degree (CFGS – L5 EQF), Systems Administration",
+      "area": "CFGS (L5 EQF), Systems Admin",
+      "courses": [
+        "Systems Specialization: Intensive training in C Programming, GNU/Linux internals, and Unix System Libraries. Focused on memory management, pointers, and low-level networking."
+      ]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Google Cloud – Professional Cloud Database Engineer",
+      "date": "2025",
+      "issuer": "Google"
+    },
+    {
+      "name": "Google Cloud – Professional Google Workspace Administrator",
+      "date": "2024",
+      "issuer": "Google"
+    },
+    {
+      "name": "Google Cloud – Professional Machine Learning Engineer",
+      "date": "2024",
+      "issuer": "Google"
+    },
+    {
+      "name": "Google Cloud – Professional Cloud Network Engineer",
+      "date": "2024",
+      "issuer": "Google"
+    },
+    {
+      "name": "Google Cloud – Professional Cloud Security Engineer",
+      "date": "2024",
+      "issuer": "Google"
+    },
+    {
+      "name": "Google Cloud – Professional Cloud Architect",
+      "date": "2024",
+      "issuer": "Google"
+    },
+    {
+      "name": "AWS – Certified Solutions Architect Professional",
+      "date": "2023",
+      "issuer": "AWS"
+    },
+    {
+      "name": "AWS – Certified Solutions Architect Associate",
+      "date": "2020",
+      "issuer": "AWS"
+    },
+    {
+      "name": "AWS – Certified Cloud Practitioner",
+      "date": "2020",
+      "issuer": "AWS"
+    },
+    {
+      "name": "Microsoft AZ-900: Microsoft Azure Fundamentals",
+      "date": "2020",
+      "issuer": "Microsoft"
+    },
+    {
+      "name": "Cisco Certified Network Professional (CCNP)",
+      "date": "2020",
+      "issuer": "Cisco"
+    },
+    {
+      "name": "Network Security Manager",
+      "date": "2020",
+      "issuer": "COETIC"
+    },
+    {
+      "name": "IS/IT Project Manager",
+      "date": "2020",
+      "issuer": "CPETIG"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Core Systems",
+      "keywords": [
+        "Bare Metal Ops",
+        "Linux Internals",
+        "TCP/IP",
+        "Sockets",
+        "DNS",
+        "HTTP/S",
+        "Kernel Tuning"
+      ]
+    },
+    {
+      "name": "Security & Pentesting",
+      "keywords": [
+        "Wireshark",
+        "Nmap",
+        "SQLmap",
+        "PKI",
+        "Firewall Hardening",
+        "IAM",
+        "DevSecOps"
+      ]
+    },
+    {
+      "name": "Storage & Virt",
+      "keywords": [
+        "High-Throughput / Distributed Storage (Lustre",
+        "GFS",
+        "ZFS",
+        "NetApp",
+        "SAN/NAS)",
+        "VMware",
+        "KVM",
+        "Proxmox"
+      ]
+    },
+    {
+      "name": "Cloud Native",
+      "keywords": [
+        "Kubernetes (K8s)",
+        "Helm",
+        "Docker",
+        "GitOps (FluxCD/ArgoCD)",
+        "Terraform",
+        "Ansible"
+      ]
+    },
+    {
+      "name": "CI/CD Pipelines",
+      "keywords": [
+        "Jenkins",
+        "GitLab CI",
+        "GitHub Actions",
+        "Bitbucket Pipelines"
+      ]
+    },
+    {
+      "name": "Observability",
+      "keywords": [
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Distributed Tracing",
+        "Alerting Strategies"
+      ]
+    },
+    {
+      "name": "AI & Compute",
+      "keywords": [
+        "CUDA",
+        "PyTorch",
+        "Machine Learning Pipelines",
+        "CNNs",
+        "HPC Workloads"
+      ]
+    },
+    {
+      "name": "Programming",
+      "keywords": [
+        "Python",
+        "Go",
+        "Bash",
+        "C",
+        "Java"
+      ]
+    },
+    {
+      "name": "Architecture",
+      "keywords": [
+        "Distributed Systems",
+        "High Availability (HA)",
+        "Disaster Recovery",
+        "Microservices"
+      ]
+    },
+    {
+      "name": "Strategic Value",
+      "keywords": [
+        "Lateral thinking",
+        "problem solving",
+        "analytical creativity",
+        "architectural foresight"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Netskope NewEdge Private Cloud",
+      "description": "Driving the infrastructure architecture and site reliability strategy for a mission-critical greenfield product, spearheading its integration into Netskope's globally distributed NewEdge private cloud.",
+      "highlights": [
+        "Foundational global edge integration with self-healing reliability and strict SLO observability.",
+        "Orchestrated automated deployments and lifecycle scaling within a highly distributed Kubernetes ecosystem.",
+        "Built Python and Go automation tooling enabling self-healing responses to hardware or service degradations.",
+        "Designed a high-fidelity Prometheus & Grafana telemetry stack to enforce strict SLOs and optimize edge latency."
+      ],
+      "keywords": [
+        "Kubernetes",
+        "NewEdge Cloud",
+        "Python",
+        "Go",
+        "Prometheus",
+        "Grafana",
+        "SLOs"
+      ]
+    },
+    {
+      "name": "Monolith to Resilient Kubernetes & GitOps",
+      "description": "Re-architected a monolithic blockchain platform into a resilient, cloud-native Kubernetes microservices ecosystem for high-profile enterprise clients.",
+      "highlights": [
+        "50% operating cost reduction and zero-downtime deployments across multi-platform CI/CD.",
+        "Implemented declarative GitOps workflows using FluxCD and ArgoCD for predictable, zero-downtime releases.",
+        "Engineered CI/CD pipelines across Jenkins, GitHub Actions, GitLab CI, and Bitbucket Pipelines.",
+        "Overhauled observability with Prometheus and Grafana to track SLOs and accelerate incident resolution."
+      ],
+      "keywords": [
+        "Kubernetes",
+        "FluxCD",
+        "ArgoCD",
+        "Helm",
+        "Docker",
+        "Jenkins",
+        "GitLab CI",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Policy-as-Code Compliance & Unified IaC",
+      "description": "Designed an automated security governance framework for major banking infrastructure alongside modular, idempotent Infrastructure-as-Code libraries across AWS and GCP.",
+      "highlights": [
+        "40% reduction in provisioning latency, zero configuration drift, and automated CIS/NIST compliance.",
+        "Integrated Policy-as-Code compliance (CIS, NIST) directly into delivery pipelines, eliminating manual hardening overhead.",
+        "Standardized multi-cloud provisioning with Terraform and Ansible, solving critical configuration drift.",
+        "Balanced strict banking security posture with rapid, repeatable infrastructure delivery."
+      ],
+      "keywords": [
+        "Terraform",
+        "Ansible",
+        "AWS",
+        "GCP",
+        "CIS / NIST",
+        "Policy-as-Code",
+        "DevSecOps"
+      ]
+    },
+    {
+      "name": "GPU/CUDA Clusters & AI Security Research",
+      "description": "Combining production AI infrastructure engineering with formal computer science research in algorithmic efficiency and offensive security.",
+      "highlights": [
+        "Production GPU/CUDA Kubernetes scheduling + UOC B.S. Thesis on AI-driven ethical hacking.",
+        "Optimized Kubernetes resource scheduling for Machine Learning pipelines, CNNs, and GPU-accelerated CUDA/PyTorch workloads.",
+        "Authored B.S. Thesis “AI Agents in Offensive Security” researching automated ethical hacking and vulnerability detection.",
+        "Achieved High Distinction (A+) in Graph Theory, Complexity Analysis, and Computer Fundamentals."
+      ],
+      "keywords": [
+        "CUDA",
+        "PyTorch",
+        "CNNs",
+        "HPC",
+        "Kubernetes",
+        "AI Agents",
+        "Offensive Security"
+      ],
+      "url": "https://hdl.handle.net/10609/152174"
+    }
+  ],
+  "meta": {
+    "canonical": "https://jpgalla.github.io/cv.pdf",
+    "version": "2.0",
+    "lastModified": "2026-12-04"
+  }
+}

@@ -1,0 +1,100 @@
+---
+name: "Juan Pérez Gallardo"
+headline: "Senior Staff Site Reliability Engineer (SRE) | Infrastructure Architect"
+version: "2.0"
+last_updated: "2026-12-04"
+location: "Based in Spain · Remote Worldwide"
+experience_since: 2003
+email: "jpgallardo@gmail.com"
+website: "https://jpgalla.github.io"
+github: "https://github.com/jpgalla"
+linkedin: "https://www.linkedin.com/in/juanperezgallardo"
+certifications_count: 13
+---
+
+# Juan Pérez Gallardo
+**Senior Staff Site Reliability Engineer (SRE) | Infrastructure Architect**
+
+## Summary
+
+Senior Staff Site Reliability Engineer and Infrastructure Architect with over 20 years of experience designing secure, resilient, and large-scale compute environments. Currently driving the engineering and reliability strategy for a high-stakes greenfield product, focusing on advanced observability, AI-driven automation, and infrastructure operations from bare metal to the application layer.
+
+I specialize in translating complex architectural challenges into stable, scalable solutions. By merging foundational systems knowledge (Linux/Networking) with modern automation and AI ecosystems (CUDA, PyTorch), I build high-performance distributed clusters and self-healing systems. Beyond technical execution, I bring a highly analytical mindset to legacy challenges, leveraging human creativity, lateral thinking, and strategic foresight to architect innovative solutions that transcend automated approaches.
+
+## Key Achievements
+- **High-Scale Architecture:** Re-architected a monolithic blockchain platform into a resilient Kubernetes microservices ecosystem, achieving a 50% cost reduction while enabling zero-downtime deployments via GitOps.
+- **Security Engineering:** Designed and implemented an automated security compliance framework (CIS, NIST) for a major banking infrastructure, integrating policy-as-code to eliminate manual hardening overhead.
+- **Infrastructure Reliability:** Engineered a unified IaC strategy (Terraform/Ansible) across multi-cloud environments, reducing provisioning latency by 40% and solving critical configuration drift issues to ensure system consistency.
+
+## Technical Skills
+- **Core Systems:** Bare Metal Ops, Linux Internals, TCP/IP, Sockets, DNS, HTTP/S, Kernel Tuning.
+- **Security & Pentesting:** Wireshark, Nmap, SQLmap, PKI, Firewall Hardening, IAM, DevSecOps.
+- **Storage & Virt:** High-Throughput / Distributed Storage (Lustre, GFS, ZFS, NetApp, SAN/NAS), VMware, KVM, Proxmox.
+- **Cloud Native:** Kubernetes (K8s), Helm, Docker, GitOps (FluxCD/ArgoCD), Terraform, Ansible.
+- **CI/CD Pipelines:** Jenkins, GitLab CI, GitHub Actions, Bitbucket Pipelines.
+- **Observability:** Prometheus, Grafana, Loki, Distributed Tracing, Alerting Strategies.
+- **AI & Compute:** CUDA, PyTorch, Machine Learning Pipelines, CNNs, HPC Workloads.
+- **Programming:** Python, Go, Bash, C, Java.
+- **Architecture:** Distributed Systems, High Availability (HA), Disaster Recovery, Microservices.
+- **Strategic Value:** Lateral thinking, problem solving, analytical creativity, architectural foresight.
+
+## Work Experience
+
+### Sr. Staff DevOps Engineer — Netskope (2025 – Present, Remote)
+Driving the infrastructure architecture and site reliability strategy for a mission-critical greenfield product, spearheading its foundational integration into Netskope's globally distributed NewEdge network.
+- **Global Infrastructure & Lifecycle:** Orchestrating the architectural integration and lifecycle management of new product services into the Netskope NewEdge private cloud, automating deployments and scaling within a highly distributed Kubernetes ecosystem.
+- **Reliability & Automation:** Developing infrastructure automation and tooling (Python/Go) to enhance system resilience, enabling self-healing mechanisms and reducing manual operational overhead during service or hardware degradations.
+- **Advanced Observability:** Designing a high-fidelity monitoring stack (Prometheus, Grafana) to define strict SLOs, proactively detect anomalies, and drive latency optimization initiatives across edge workloads.
+
+### Cloud Architect, DevOps, SRE — SNGULAR (2021 – 2025, Remote)
+Served as a Lead Site Reliability Engineer and Architect for high-profile clients in banking and blockchain sectors, designing scalable cloud-native ecosystems and driving the adoption of SRE best practices.
+- **AI & Compute Architecture:** Re-engineered legacy platforms into resilient Kubernetes clusters, optimizing resource scheduling for Machine Learning workloads, Convolutional Neural Networks (CNNs), and GPU-accelerated computing (CUDA, PyTorch).
+- **CI/CD & GitOps:** Designed and maintained continuous integration and delivery (CI/CD) pipelines across multiple platforms (Jenkins, GitHub Actions, GitLab CI, Bitbucket Pipelines), enabling zero-downtime deployments and reducing operating costs by 50%.
+- **Infrastructure as Code (IaC):** Architected modular, idempotent infrastructure libraries using Terraform and Ansible, standardizing deployments across multi-cloud environments (AWS/GCP) and reducing provisioning latency by 40%.
+- **Security & Observability:** Designed an automated Policy-as-Code governance framework ensuring strict compliance (CIS, NIST), and overhauled the telemetry stack (Prometheus, Grafana) to track SLOs, accelerating incident resolution.
+
+### Cloud Transformation & Architect Associate Manager — Accenture (2020 – 2021, Remote)
+Led technical strategy and cloud architecture for enterprise-level digital transformation projects, focusing on reliability, scalability, and operational excellence across multi-cloud environments.
+- **Enterprise Cloud Migration:** Orchestrated complex migrations of mission-critical applications to AWS, Azure, and GCP, executing zero-downtime cutover strategies and ensuring strict data integrity.
+- **Reliability Architecture:** Defined and enforced engineering standards based on the Well-Architected Framework, improving system fault tolerance and security posture across distributed environments.
+- **Capacity Planning & Optimization:** Led resource optimization initiatives for multi-cloud infrastructures, balancing performance requirements with cost efficiency through rigorous capacity planning and auto-scaling strategies.
+- **Technical Leadership:** Directed the technical assessment of legacy infrastructures, translating high-level business goals into concrete, scalable architectural blueprints and trusted engineering roadmaps.
+
+### Tech Lead & Senior Solution Architect — WhiteBearSolutions (2006 – 2020, Remote)
+Played a pivotal role in the engineering and delivery of Linux-based appliances. Evolved from hands-on systems administration to leading technical operations for mission-critical, high-performance environments.
+- **Bare Metal & Virtualization:** Executed bare-metal installations of server racks and networking equipment, administering enterprise virtualization platforms (VMware, KVM, Proxmox) for large-scale deployments.
+- **High-Throughput / Distributed Storage:** Architected and deployed high-performance cluster projects utilizing distributed file systems (Lustre, GFS, ZFS) and enterprise SAN/NAS hardware (NetApp) to guarantee data durability and I/O efficiency.
+- **Linux & Network Internals:** Performed deep systems troubleshooting bottom-up, including kernel tuning, sockets optimization, and network hardening (iptables, firewalld, Wireshark) to ensure the performance and security of proprietary appliances.
+- **Site Reliability & Ops:** Directed the Managed Services division, establishing on-call rotations and acting as the final escalation point for complex outages affecting infrastructure and storage subsystems.
+- **Identity Management (IAM):** Designed and deployed large-scale directory services and authentication architectures (OpenLDAP, Kerberos, SAML), standardizing access control across heterogeneous networks.
+
+### System and Network Security Administrator — Mecalux (2003 – 2006, Barcelona)
+Administered complex, heterogeneous IT environments for a global industrial leader. Laid the groundwork for a career in reliability by managing critical network infrastructure and data systems across international locations.
+- **Multi-OS Systems Administration:** Managed and secured a diverse fleet of servers including Unix, Solaris, Linux, and Windows, ensuring high availability for industrial warehouse management systems (WMS).
+- **Database Administration (DBA):** Performed database maintenance and tuning for Oracle and MySQL clusters, optimizing query performance and establishing robust backup/recovery strategies.
+- **Network Engineering:** Designed and maintained secure network topologies, implementing encrypted VPNs, routing protocols, and firewall rules to protect sensitive corporate data across global offices.
+- **Security Implementation:** Defined and enforced corporate security policies for remote access and data transmission, ensuring compliance and data integrity in a distributed environment.
+
+## Education
+
+### Bachelor of Science (B.S.), Computer Engineering — Universitat Oberta de Catalunya (UOC) (Barcelona, Spain)
+- **Key Coursework:** Achieved High Distinction (A+) in Graph Theory, Complexity Analysis, and Computer Fundamentals. Strong focus on algorithmic efficiency.
+- **Bachelor Thesis:** [AI Agents in Offensive Security](https://hdl.handle.net/10609/152174) — Research on leveraging Artificial Intelligence for automated ethical hacking and vulnerability detection.
+
+### Associate Degree (CFGS – L5 EQF), Systems Administration — Tiempos Modernos (Zaragoza, Spain)
+- **Systems Specialization:** Intensive training in C Programming, GNU/Linux internals, and Unix System Libraries. Focused on memory management, pointers, and low-level networking.
+
+## Certifications (13)
+- **2025** — Google Cloud – Professional Cloud Database Engineer (Google)
+- **2024** — Google Cloud – Professional Google Workspace Administrator (Google)
+- **2024** — Google Cloud – Professional Machine Learning Engineer (Google)
+- **2024** — Google Cloud – Professional Cloud Network Engineer (Google)
+- **2024** — Google Cloud – Professional Cloud Security Engineer (Google)
+- **2024** — Google Cloud – Professional Cloud Architect (Google)
+- **2023** — AWS – Certified Solutions Architect Professional (AWS)
+- **2020** — AWS – Certified Solutions Architect Associate (AWS)
+- **2020** — AWS – Certified Cloud Practitioner (AWS)
+- **2020** — Microsoft AZ-900: Microsoft Azure Fundamentals (Microsoft)
+- **2020** — Cisco Certified Network Professional (CCNP) (Cisco)
+- **2020** — Network Security Manager (COETIC)
+- **2020** — IS/IT Project Manager (CPETIG)

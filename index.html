@@ -1,497 +1,343 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-	<meta http-equiv='cache-control' content='no-cache'> 
-	<meta http-equiv='expires' content='0'> 
-	<meta http-equiv='pragma' content='no-cache'>
-    <title>CV Terminal</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Senior Staff SRE CV presented in a terminal UI.">
-    <link rel="stylesheet" href="https://unpkg.com/xterm@5.2.1/css/xterm.css">
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap" rel="stylesheet">
-    <style>
-        *,
-        *::before,
-        *::after {
-        box-sizing: border-box;
-        padding: 0;
-        margin: 0;
+<!DOCTYPE html><html lang="en" class="scroll-smooth"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Juan Pérez Gallardo — Senior Staff SRE &amp; Infrastructure Architect</title><meta name="description" content="Interactive editorial portfolio of Juan Pérez Gallardo, Senior Staff SRE &#38; Infrastructure Architect with 20+ years of experience from bare metal to global edge and AI compute."><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="canonical" href="https://jpgalla.github.io"><!-- OpenGraph & Twitter --><meta property="og:type" content="website"><meta property="og:title" content="Juan Pérez Gallardo — Senior Staff SRE &#38; Infrastructure Architect"><meta property="og:description" content="Interactive editorial portfolio of Juan Pérez Gallardo, Senior Staff SRE &#38; Infrastructure Architect with 20+ years of experience from bare metal to global edge and AI compute."><meta property="og:url" content="https://jpgalla.github.io"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Juan Pérez Gallardo — Senior Staff SRE &#38; Infrastructure Architect"><meta name="twitter:description" content="Interactive editorial portfolio of Juan Pérez Gallardo, Senior Staff SRE &#38; Infrastructure Architect with 20+ years of experience from bare metal to global edge and AI compute."><!-- Google Fonts: Instrument Serif, Plus Jakarta Sans, JetBrains Mono --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet"><!-- SSOT Theme Tokens (synced with LaTeX CV) --><style>
+  :root {
+    --bg-canvas: #FAF9F5;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F2F0E8;
+    --text-ink: #191918;
+    --text-muted: #575652;
+    --accent: #C85A28;
+    --accent-soft: rgba(200, 90, 40, 0.10);
+  }
+  html.dark {
+    --bg-canvas: #0E0E0D;
+    --bg-surface: #161615;
+    --bg-subtle: #1D1D1B;
+    --text-ink: #F2F1EC;
+    --text-muted: #989790;
+    --accent: #E28052;
+    --accent-soft: rgba(226, 128, 82, 0.14);
+  }
+</style><!-- Prevent dark-mode flash on load --><script>
+      try {
+        if (localStorage.getItem('jpg-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
         }
+      } catch (e) {}
+    </script><!-- Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Juan Pérez Gallardo","jobTitle":"Senior Staff SRE & Infrastructure Architect","url":"https://jpgalla.github.io","email":"mailto:jpgallardo@gmail.com","sameAs":["https://github.com/jpgalla","https://www.linkedin.com/in/juanperezgallardo"],"worksFor":{"@type":"Organization","name":"Netskope"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Universitat Oberta de Catalunya (UOC)"},{"@type":"CollegeOrUniversity","name":"Tiempos Modernos"}]}</script><link rel="stylesheet" href="/_astro/index.BxxWfuca.css"></head> <body class="min-h-screen selection:bg-accentSoft">   <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 px-4 py-2.5 rounded-full bg-ink text-canvas font-mono text-xs flex items-center gap-2.5 shadow-lg"> <span class="w-2 h-2 rounded-full bg-live"></span> <span>Copied <strong class="font-medium">jpgallardo@gmail.com</strong></span> </div>    <header class="fixed top-4 sm:top-6 inset-x-0 z-40 px-4 sm:px-6 pointer-events-none"> <nav class="max-w-4xl mx-auto glass-nav rounded-full px-3 sm:px-4 h-12 sm:h-14 flex items-center justify-between gap-2 pointer-events-auto" aria-label="Primary Navigation"> <a href="#top" class="flex items-center gap-2.5 pl-1 pr-2 group"> <span class="w-7 h-7 rounded-full bg-ink text-canvas flex items-center justify-center font-mono text-[11px] font-medium tracking-tight group-hover:scale-105 transition-transform"> JP </span> <span class="font-sans font-medium text-sm tracking-tight text-ink hidden sm:inline"> Juan Pérez Gallardo </span> </a> <div class="hidden md:flex items-center gap-1 text-xs font-medium text-muted"> <a href="#explore" class="px-3 py-1.5 rounded-full hover:text-ink hover:bg-subtle transition-colors">Explore</a> <a href="#work" class="px-3 py-1.5 rounded-full hover:text-ink hover:bg-subtle transition-colors">Work</a> <a href="#trajectory" class="px-3 py-1.5 rounded-full hover:text-ink hover:bg-subtle transition-colors">Trajectory</a> <a href="#credentials" class="px-3 py-1.5 rounded-full hover:text-ink hover:bg-subtle transition-colors">Credentials</a> <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-full text-accent hover:bg-accentSoft transition-colors font-mono text-[11px]">
+CV ↗
+</a> </div> <div class="flex items-center gap-1.5 sm:gap-2"> <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-subtle/80 font-mono text-[11px] text-muted" title="Local Time (Europe/Madrid)"> <span class="w-1.5 h-1.5 rounded-full bg-live live-dot"></span> <span class="hidden sm:inline">ES</span> <span id="cet-clock" class="text-ink tabular-nums">--:--</span> </div> <button id="theme-toggle" type="button" aria-label="Toggle Light and Dark Mode" class="w-8 h-8 rounded-full flex items-center justify-center text-muted hover:text-ink hover:bg-subtle transition-colors cursor-pointer"> <svg id="icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"></path> </svg> <svg id="icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"> <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"></path> </svg> </button> </div> </nav> </header> <main id="top" class="max-w-5xl mx-auto px-5 sm:px-8 pt-28 sm:pt-36 pb-20"> <!-- =================================================================== --> <!-- 01. ASYMMETRIC EDITORIAL HERO                                       --> <!-- =================================================================== --> <section class="pb-14 sm:pb-20"> <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-xs text-muted mb-8 sm:mb-10 reveal"> <span class="w-2 h-2 rounded-full bg-live live-dot shrink-0"></span> <span class="font-medium text-ink">Senior Staff SRE &amp; Infrastructure Architect</span> <span class="hidden sm:inline opacity-40">·</span> <span class="hidden sm:inline">Based in Spain · Remote Worldwide</span> </div> <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end"> <div class="lg:col-span-8 reveal"> <h1 class="font-sans font-medium text-[2.4rem] sm:text-[3.5rem] lg:text-[4.15rem] leading-[1.04] tracking-[-0.035em] text-ink"> Twenty years of architecting  <span class="font-serif italic font-normal text-accent text-[1.12em]">resilient</span>  systems—from bare metal to  <span class="font-serif italic font-normal text-accent text-[1.12em]">global edge &amp; AI.</span> </h1> </div> <div class="lg:col-span-4 space-y-5 reveal"> <p class="text-sm sm:text-[0.95rem] leading-[1.7] text-muted"> Bridging two decades of foundational Linux &amp; networking internals with modern Kubernetes, GitOps, and GPU/AI compute—bringing lateral thinking and analytical creativity beyond automated playbooks. </p> <div class="flex flex-wrap items-center gap-2.5 pt-1"> <button id="hero-copy-btn" type="button" class="pill-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-ink text-canvas text-xs font-medium"> <span>Copy email</span> </button> <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" class="pill-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-surface border border-hairline text-xs font-medium text-ink hover:border-accent/50"> <span>Download CV</span> <span class="text-accent">↗</span> </a> <a href="#work" class="pill-btn inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-medium text-muted hover:text-ink"> <span>Dossiers ↓</span> </a> </div> </div> </div> </section> <!-- =================================================================== --> <!-- 02. THE ARCHITECT'S PROMPT BAR (Interactive Exploration)            --> <!-- =================================================================== --> <section id="explore" class="pb-20 sm:pb-28 reveal"> <div class="max-w-3xl mx-auto"> <div class="flex items-center justify-between mb-3 px-1"> <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+Interactive Briefing
+</span> <span class="font-mono text-[11px] text-muted/80">
+Grounded strictly in CV · 2003–2026 </span> </div> <form id="prompt-form" class="prompt-shell rounded-2xl p-2 sm:p-2.5 flex items-center gap-2"> <div class="pl-2.5 pr-1 flex items-center text-accent" aria-hidden="true"> <span class="font-mono text-sm font-medium">→</span> <span class="prompt-caret inline-block w-1.5 h-4 bg-accent/80 ml-1 rounded-[1px]"></span> </div> <input id="prompt-input" type="text" autocomplete="off" placeholder="Ask about my architecture, cloud migrations, AI/CUDA, or 20+ years in SRE..." class="w-full bg-transparent text-sm sm:text-[0.95rem] text-ink placeholder:text-muted/70 focus:outline-none py-2" aria-label="Ask about Juan Pérez Gallardo's career and architecture"> <button type="submit" class="pill-btn shrink-0 px-4 py-2 rounded-xl bg-ink text-canvas font-mono text-xs font-medium">
+Ask
+</button> </form> <div class="flex flex-wrap items-center gap-2 mt-3.5 px-0.5"> <button type="button" class="prompt-pill pill-btn px-3 py-1.5 rounded-full bg-surface border border-hairline text-xs text-muted hover:text-ink hover:border-ink/25" data-query="cost"> How did he cut cloud costs by 50%? </button><button type="button" class="prompt-pill pill-btn px-3 py-1.5 rounded-full bg-surface border border-hairline text-xs text-muted hover:text-ink hover:border-ink/25" data-query="cuda"> Bare metal to CUDA &amp; AI clusters </button><button type="button" class="prompt-pill pill-btn px-3 py-1.5 rounded-full bg-surface border border-hairline text-xs text-muted hover:text-ink hover:border-ink/25" data-query="thesis"> Thesis: AI Agents in Offensive Security </button><button type="button" class="prompt-pill pill-btn px-3 py-1.5 rounded-full bg-surface border border-hairline text-xs text-muted hover:text-ink hover:border-ink/25" data-query="netskope"> Netskope NewEdge greenfield work </button><button type="button" class="prompt-pill pill-btn px-3 py-1.5 rounded-full bg-surface border border-hairline text-xs text-muted hover:text-ink hover:border-ink/25" data-query="credentials"> Full cloud &amp; security credentials </button> </div> <div id="briefing-panel" class="briefing-panel mt-4" aria-live="polite"> <div class="briefing-inner"> <div id="briefing-card" class="rounded-2xl bg-surface border border-hairline p-5 sm:p-6 shadow-sm"> <div class="flex items-start justify-between gap-4 pb-3 border-b border-hairline"> <div> <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-accent block">Architect's Briefing</span> <h3 id="briefing-title" class="font-serif italic text-xl sm:text-2xl text-ink mt-0.5"></h3> </div> <button id="briefing-clear" type="button" class="font-mono text-[11px] text-muted hover:text-ink px-2.5 py-1 rounded-full hover:bg-subtle transition-colors cursor-pointer">
+Clear ×
+</button> </div> <p id="briefing-body" class="text-sm sm:text-[0.95rem] leading-[1.72] text-ink/90 mt-4"></p> <div id="briefing-link-wrap" class="mt-3 hidden"> <a id="briefing-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-xs text-accent hover:underline"></a> </div> <div id="briefing-tags" class="flex flex-wrap gap-1.5 mt-4 pt-3 border-t border-hairline"></div> </div> </div> </div> </div> </section> <!-- =================================================================== --> <!-- 03. SELECTED IMPACT — ASYMMETRIC EDITORIAL BENTO GRID               --> <!-- =================================================================== --> <section id="work" class="py-14 sm:py-20 border-t border-hairline"> <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal"> <div> <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">Selected Impact</span> <h2 class="font-sans font-medium text-2xl sm:text-4xl tracking-[-0.03em] text-ink mt-1.5">
+Architectural <span class="font-serif italic font-normal text-accent">Dossiers</span> </h2> </div> <p class="text-xs sm:text-sm text-muted max-w-xs">
+Select any dossier to inspect the full architectural context, stack, and measurable outcomes.
+</p> </div> <div class="grid grid-cols-1 md:grid-cols-12 gap-5"> <button type="button" class="dossier-card bento-card md:col-span-7 text-left rounded-2xl p-6 sm:p-8 flex flex-col justify-between min-h-[260px] group reveal cursor-pointer" data-dossier="netskope"> <div class="w-full"> <div class="flex items-center justify-between font-mono text-[11px] text-muted"> <span>01 / GREENFIELD GLOBAL EDGE</span> <span class="text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span> </div>  <h3 class="font-sans font-medium tracking-[-0.02em] text-ink text-xl sm:text-2xl mt-4"> Netskope NewEdge Private Cloud  </h3> <p class="text-sm text-muted leading-relaxed mt-2.5 max-w-xl"> Architecting the foundational integration of a mission-critical greenfield product into Netskope&#39;s globally distributed NewEdge network—with Python/Go self-healing automation and strict Prometheus/Grafana SLOs. </p> </div> <div class="flex flex-wrap items-center justify-between gap-3 pt-6 mt-6 border-t border-hairline w-full"> <div class="flex flex-wrap gap-1.5 font-mono text-[10px] text-muted"> <span class="px-2.5 py-1 rounded-full bg-subtle">Kubernetes</span><span class="px-2.5 py-1 rounded-full bg-subtle">Python / Go</span><span class="px-2.5 py-1 rounded-full bg-subtle">Prometheus &amp; SLOs</span> </div> <span class="font-mono text-[11px] text-ink">2025 — Present</span> </div> </button><button type="button" class="dossier-card bento-card md:col-span-5 text-left rounded-2xl p-6 sm:p-8 flex flex-col justify-between min-h-[260px] group reveal cursor-pointer" data-dossier="blockchain"> <div class="w-full"> <div class="flex items-center justify-between font-mono text-[11px] text-muted"> <span>02 / −50% OPERATING COST</span> <span class="text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span> </div> <div class="font-serif italic text-4xl sm:text-5xl text-accent mt-3 leading-none"> −50% </div> <h3 class="font-sans font-medium tracking-[-0.02em] text-ink text-lg sm:text-xl mt-2"> Blockchain &amp; Cloud-Native Re-architecture  </h3> <p class="text-sm text-muted leading-relaxed mt-2.5 max-w-xl"> Migrated a monolithic blockchain platform to resilient Kubernetes microservices with zero-downtime GitOps (FluxCD/ArgoCD). </p> </div> <div class="flex items-center justify-between pt-5 mt-6 border-t border-hairline w-full font-mono text-[11px] text-muted"> <span>SNGULAR · GitOps</span> <span class="text-ink">Open Dossier →</span> </div> </button><button type="button" class="dossier-card bento-card md:col-span-5 text-left rounded-2xl p-6 sm:p-8 flex flex-col justify-between min-h-[260px] group reveal cursor-pointer" data-dossier="banking"> <div class="w-full"> <div class="flex items-center justify-between font-mono text-[11px] text-muted"> <span>03 / BANKING SCALE</span> <span class="text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span> </div> <div class="font-serif italic text-4xl sm:text-5xl text-accent mt-3 leading-none"> −40% </div> <h3 class="font-sans font-medium tracking-[-0.02em] text-ink text-lg sm:text-xl mt-2"> Policy-as-Code &amp; Multi-Cloud IaC  </h3> <p class="text-sm text-muted leading-relaxed mt-2.5 max-w-xl"> Automated CIS/NIST compliance for major banking infrastructure and unified Terraform/Ansible IaC across AWS &amp; GCP. </p> </div> <div class="flex items-center justify-between pt-5 mt-6 border-t border-hairline w-full font-mono text-[11px] text-muted"> <span>CIS / NIST · Terraform</span> <span class="text-ink">Open Dossier →</span> </div> </button><button type="button" class="dossier-card bento-card md:col-span-7 text-left rounded-2xl p-6 sm:p-8 flex flex-col justify-between min-h-[260px] group reveal cursor-pointer" data-dossier="ai-security"> <div class="w-full"> <div class="flex items-center justify-between font-mono text-[11px] text-muted"> <span>04 / AI COMPUTE &amp; RESEARCH</span> <span class="text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">↗</span> </div>  <h3 class="font-sans font-medium tracking-[-0.02em] text-ink text-xl sm:text-2xl mt-4"> GPU/CUDA Clusters &amp;  <span class="font-serif italic font-normal text-accent">“AI Agents in Offensive Security”</span> </h3> <p class="text-sm text-muted leading-relaxed mt-2.5 max-w-xl"> Engineered GPU-accelerated Kubernetes scheduling for ML/CNNs (CUDA, PyTorch), paired with UOC Computer Engineering B.S. research on AI-driven ethical hacking and High Distinction (A+) in Graph Theory &amp; Complexity Analysis. </p> </div> <div class="flex flex-wrap items-center justify-between gap-3 pt-6 mt-6 border-t border-hairline w-full"> <div class="flex flex-wrap gap-1.5 font-mono text-[10px] text-muted"> <span class="px-2.5 py-1 rounded-full bg-subtle">CUDA &amp; PyTorch</span><span class="px-2.5 py-1 rounded-full bg-subtle">CNNs / HPC</span><span class="px-2.5 py-1 rounded-full bg-subtle">UOC B.S. Thesis</span> </div> <span class="font-mono text-[11px] text-ink">Open Dossier →</span> </div> </button> </div> </section> <!-- =================================================================== --> <!-- 04. CAREER LEDGER                                                   --> <!-- =================================================================== --> <section id="trajectory" class="py-14 sm:py-20 border-t border-hairline"> <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal"> <div> <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+Trajectory · 2003 — Present
+</span> <h2 class="font-sans font-medium text-2xl sm:text-4xl tracking-[-0.03em] text-ink mt-1.5">
+Career <span class="font-serif italic font-normal text-accent">Ledger</span> </h2> </div> <span class="font-mono text-xs text-muted">Click any role to expand highlights</span> </div> <div class="border-t border-hairline reveal"> <div class="border-b border-hairline"> <button type="button" class="ledger-trigger w-full py-5 sm:py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left group cursor-pointer" aria-expanded="true"> <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4"> <span class="font-sans font-medium text-lg sm:text-xl text-ink group-hover:text-accent transition-colors"> Netskope </span> <span class="text-sm text-muted"> Sr. Staff DevOps Engineer · Remote </span> </div> <div class="flex items-center justify-between sm:justify-end gap-5"> <span class="font-mono text-xs text-muted tabular-nums"> 2025 — Present </span> <span class="ledger-icon font-mono text-base w-4 text-center text-accent"> − </span> </div> </button> <div class="ledger-body is-open"> <div class="ledger-inner pb-6 pr-2 sm:pr-10"> <ul class="space-y-2 text-sm text-muted leading-relaxed"> <li> <strong class="text-ink font-medium">Global Infrastructure &amp; Lifecycle:</strong> Orchestrating the architectural integration and lifecycle management of new product services into the Netskope NewEdge private cloud, automating deployments and scaling within a highly distributed Kubernetes ecosystem. </li><li> <strong class="text-ink font-medium">Reliability &amp; Automation:</strong> Developing infrastructure automation and tooling (Python/Go) to enhance system resilience, enabling self-healing mechanisms and reducing manual operational overhead during service or hardware degradations. </li><li> <strong class="text-ink font-medium">Advanced Observability:</strong> Designing a high-fidelity monitoring stack (Prometheus, Grafana) to define strict SLOs, proactively detect anomalies, and drive latency optimization initiatives across edge workloads. </li> </ul> </div> </div> </div><div class="border-b border-hairline"> <button type="button" class="ledger-trigger w-full py-5 sm:py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left group cursor-pointer" aria-expanded="false"> <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4"> <span class="font-sans font-medium text-lg sm:text-xl text-ink group-hover:text-accent transition-colors"> SNGULAR </span> <span class="text-sm text-muted"> Cloud Architect, DevOps, SRE · Remote </span> </div> <div class="flex items-center justify-between sm:justify-end gap-5"> <span class="font-mono text-xs text-muted tabular-nums"> 2021 — 2025 </span> <span class="ledger-icon font-mono text-base w-4 text-center text-muted group-hover:text-accent"> + </span> </div> </button> <div class="ledger-body "> <div class="ledger-inner pb-6 pr-2 sm:pr-10"> <ul class="space-y-2 text-sm text-muted leading-relaxed"> <li> <strong class="text-ink font-medium">AI &amp; Compute Architecture:</strong> Re-engineered legacy platforms into resilient Kubernetes clusters, optimizing resource scheduling for Machine Learning workloads, Convolutional Neural Networks (CNNs), and GPU-accelerated computing (CUDA, PyTorch). </li><li> <strong class="text-ink font-medium">CI/CD &amp; GitOps:</strong> Designed and maintained continuous integration and delivery (CI/CD) pipelines across multiple platforms (Jenkins, GitHub Actions, GitLab CI, Bitbucket Pipelines), enabling zero-downtime deployments and reducing operating costs by 50%. </li><li> <strong class="text-ink font-medium">Infrastructure as Code (IaC):</strong> Architected modular, idempotent infrastructure libraries using Terraform and Ansible, standardizing deployments across multi-cloud environments (AWS/GCP) and reducing provisioning latency by 40%. </li><li> <strong class="text-ink font-medium">Security &amp; Observability:</strong> Designed an automated Policy-as-Code governance framework ensuring strict compliance (CIS, NIST), and overhauled the telemetry stack (Prometheus, Grafana) to track SLOs, accelerating incident resolution. </li> </ul> </div> </div> </div><div class="border-b border-hairline"> <button type="button" class="ledger-trigger w-full py-5 sm:py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left group cursor-pointer" aria-expanded="false"> <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4"> <span class="font-sans font-medium text-lg sm:text-xl text-ink group-hover:text-accent transition-colors"> Accenture </span> <span class="text-sm text-muted"> Cloud Transformation &amp; Architect Associate Manager · Remote </span> </div> <div class="flex items-center justify-between sm:justify-end gap-5"> <span class="font-mono text-xs text-muted tabular-nums"> 2020 — 2021 </span> <span class="ledger-icon font-mono text-base w-4 text-center text-muted group-hover:text-accent"> + </span> </div> </button> <div class="ledger-body "> <div class="ledger-inner pb-6 pr-2 sm:pr-10"> <ul class="space-y-2 text-sm text-muted leading-relaxed"> <li> <strong class="text-ink font-medium">Enterprise Cloud Migration:</strong> Orchestrated complex migrations of mission-critical applications to AWS, Azure, and GCP, executing zero-downtime cutover strategies and ensuring strict data integrity. </li><li> <strong class="text-ink font-medium">Reliability Architecture:</strong> Defined and enforced engineering standards based on the Well-Architected Framework, improving system fault tolerance and security posture across distributed environments. </li><li> <strong class="text-ink font-medium">Capacity Planning &amp; Optimization:</strong> Led resource optimization initiatives for multi-cloud infrastructures, balancing performance requirements with cost efficiency through rigorous capacity planning and auto-scaling strategies. </li><li> <strong class="text-ink font-medium">Technical Leadership:</strong> Directed the technical assessment of legacy infrastructures, translating high-level business goals into concrete, scalable architectural blueprints and trusted engineering roadmaps. </li> </ul> </div> </div> </div><div class="border-b border-hairline"> <button type="button" class="ledger-trigger w-full py-5 sm:py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left group cursor-pointer" aria-expanded="false"> <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4"> <span class="font-sans font-medium text-lg sm:text-xl text-ink group-hover:text-accent transition-colors"> WhiteBearSolutions </span> <span class="text-sm text-muted"> Tech Lead &amp; Senior Solution Architect · Remote </span> </div> <div class="flex items-center justify-between sm:justify-end gap-5"> <span class="font-mono text-xs text-muted tabular-nums"> 2006 — 2020 </span> <span class="ledger-icon font-mono text-base w-4 text-center text-muted group-hover:text-accent"> + </span> </div> </button> <div class="ledger-body "> <div class="ledger-inner pb-6 pr-2 sm:pr-10"> <ul class="space-y-2 text-sm text-muted leading-relaxed"> <li> <strong class="text-ink font-medium">Bare Metal &amp; Virtualization:</strong> Executed bare-metal installations of server racks and networking equipment, administering enterprise virtualization platforms (VMware, KVM, Proxmox) for large-scale deployments. </li><li> <strong class="text-ink font-medium">High-Throughput / Distributed Storage:</strong> Architected and deployed high-performance cluster projects utilizing distributed file systems (Lustre, GFS, ZFS) and enterprise SAN/NAS hardware (NetApp) to guarantee data durability and I/O efficiency. </li><li> <strong class="text-ink font-medium">Linux &amp; Network Internals:</strong> Performed deep systems troubleshooting bottom-up, including kernel tuning, sockets optimization, and network hardening (iptables, firewalld, Wireshark) to ensure the performance and security of proprietary appliances. </li><li> <strong class="text-ink font-medium">Site Reliability &amp; Ops:</strong> Directed the Managed Services division, establishing on-call rotations and acting as the final escalation point for complex outages affecting infrastructure and storage subsystems. </li><li> <strong class="text-ink font-medium">Identity Management (IAM):</strong> Designed and deployed large-scale directory services and authentication architectures (OpenLDAP, Kerberos, SAML), standardizing access control across heterogeneous networks. </li> </ul> </div> </div> </div><div class="border-b border-hairline"> <button type="button" class="ledger-trigger w-full py-5 sm:py-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-left group cursor-pointer" aria-expanded="false"> <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4"> <span class="font-sans font-medium text-lg sm:text-xl text-ink group-hover:text-accent transition-colors"> Mecalux </span> <span class="text-sm text-muted"> System and Network Security Administrator · Barcelona </span> </div> <div class="flex items-center justify-between sm:justify-end gap-5"> <span class="font-mono text-xs text-muted tabular-nums"> 2003 — 2006 </span> <span class="ledger-icon font-mono text-base w-4 text-center text-muted group-hover:text-accent"> + </span> </div> </button> <div class="ledger-body "> <div class="ledger-inner pb-6 pr-2 sm:pr-10"> <ul class="space-y-2 text-sm text-muted leading-relaxed"> <li> <strong class="text-ink font-medium">Multi-OS Systems Administration:</strong> Managed and secured a diverse fleet of servers including Unix, Solaris, Linux, and Windows, ensuring high availability for industrial warehouse management systems (WMS). </li><li> <strong class="text-ink font-medium">Database Administration (DBA):</strong> Performed database maintenance and tuning for Oracle and MySQL clusters, optimizing query performance and establishing robust backup/recovery strategies. </li><li> <strong class="text-ink font-medium">Network Engineering:</strong> Designed and maintained secure network topologies, implementing encrypted VPNs, routing protocols, and firewall rules to protect sensitive corporate data across global offices. </li><li> <strong class="text-ink font-medium">Security Implementation:</strong> Defined and enforced corporate security policies for remote access and data transmission, ensuring compliance and data integrity in a distributed environment. </li> </ul> </div> </div> </div> </div> </section> <!-- =================================================================== --> <!-- 05. TECHNICAL MATRIX & CREDENTIALS                                  --> <!-- =================================================================== --> <section id="credentials" class="py-14 sm:py-20 border-t border-hairline"> <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14"> <!-- Left Column: Filterable Capability Index --> <div class="lg:col-span-5 reveal"> <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">Capability Index</span> <h2 class="font-sans font-medium text-2xl sm:text-3xl tracking-[-0.03em] text-ink mt-1.5">
+Technical <span class="font-serif italic font-normal text-accent">Matrix</span> </h2> <div class="flex flex-wrap gap-1.5 mt-5 mb-6" role="tablist"> <button type="button" class="filter-pill cap-filter active px-3 py-1 rounded-full border border-hairline font-mono text-[11px]" data-cap="all">
+All
+</button> <button type="button" class="filter-pill cap-filter px-3 py-1 rounded-full border border-hairline font-mono text-[11px] text-muted" data-cap="core"> Core &amp; Linux </button><button type="button" class="filter-pill cap-filter px-3 py-1 rounded-full border border-hairline font-mono text-[11px] text-muted" data-cap="cloud"> Cloud &amp; GitOps </button><button type="button" class="filter-pill cap-filter px-3 py-1 rounded-full border border-hairline font-mono text-[11px] text-muted" data-cap="ai"> AI &amp; Code </button><button type="button" class="filter-pill cap-filter px-3 py-1 rounded-full border border-hairline font-mono text-[11px] text-muted" data-cap="sec"> Security &amp; Storage </button> </div> <div class="space-y-4"> <div class="cap-group p-4 rounded-2xl bg-surface border border-hairline" data-cap="core"> <div class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">Core Systems &amp; Linux</div> <div class="flex flex-wrap gap-1.5 text-xs text-ink/90"> <span class="px-2.5 py-1 rounded-md bg-subtle">Bare Metal Ops</span><span class="px-2.5 py-1 rounded-md bg-subtle">Linux Internals</span><span class="px-2.5 py-1 rounded-md bg-subtle">Kernel Tuning</span><span class="px-2.5 py-1 rounded-md bg-subtle">TCP/IP &amp; Sockets</span><span class="px-2.5 py-1 rounded-md bg-subtle">DNS / HTTP(S)</span><span class="px-2.5 py-1 rounded-md bg-subtle">High Availability</span> </div> </div><div class="cap-group p-4 rounded-2xl bg-surface border border-hairline" data-cap="cloud"> <div class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">Cloud Native, GitOps &amp; Observability</div> <div class="flex flex-wrap gap-1.5 text-xs text-ink/90"> <span class="px-2.5 py-1 rounded-md bg-subtle">Kubernetes (K8s)</span><span class="px-2.5 py-1 rounded-md bg-subtle">Helm / Docker</span><span class="px-2.5 py-1 rounded-md bg-subtle">FluxCD / ArgoCD</span><span class="px-2.5 py-1 rounded-md bg-subtle">Terraform / Ansible</span><span class="px-2.5 py-1 rounded-md bg-subtle">Prometheus / Grafana</span><span class="px-2.5 py-1 rounded-md bg-subtle">Loki / Tracing</span><span class="px-2.5 py-1 rounded-md bg-subtle">CI/CD Pipelines</span> </div> </div><div class="cap-group p-4 rounded-2xl bg-surface border border-hairline" data-cap="ai"> <div class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">AI / HPC &amp; Programming</div> <div class="flex flex-wrap gap-1.5 text-xs text-ink/90"> <span class="px-2.5 py-1 rounded-md bg-subtle">CUDA</span><span class="px-2.5 py-1 rounded-md bg-subtle">PyTorch</span><span class="px-2.5 py-1 rounded-md bg-subtle">ML Pipelines / CNNs</span><span class="px-2.5 py-1 rounded-md bg-subtle">HPC Workloads</span><span class="px-2.5 py-1 rounded-md bg-subtle">Python</span><span class="px-2.5 py-1 rounded-md bg-subtle">Go</span><span class="px-2.5 py-1 rounded-md bg-subtle">C / Bash / Java</span> </div> </div><div class="cap-group p-4 rounded-2xl bg-surface border border-hairline" data-cap="sec"> <div class="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">Security, Storage &amp; Virtualization</div> <div class="flex flex-wrap gap-1.5 text-xs text-ink/90"> <span class="px-2.5 py-1 rounded-md bg-subtle">Wireshark / Nmap / SQLmap</span><span class="px-2.5 py-1 rounded-md bg-subtle">PKI / IAM / DevSecOps</span><span class="px-2.5 py-1 rounded-md bg-subtle">Lustre / GFS / ZFS</span><span class="px-2.5 py-1 rounded-md bg-subtle">NetApp SAN/NAS</span><span class="px-2.5 py-1 rounded-md bg-subtle">VMware / KVM / Proxmox</span> </div> </div> </div> </div> <!-- Right Column: Education + Filterable Certifications --> <div class="lg:col-span-7 space-y-10 reveal"> <div> <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted">Academic Foundations</span> <h2 class="font-sans font-medium text-2xl sm:text-3xl tracking-[-0.03em] text-ink mt-1.5">
+Education &amp; <span class="font-serif italic font-normal text-accent">Credentials</span> </h2> <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5"> <div class="p-5 rounded-2xl bg-surface border border-hairline"> <span class="font-mono text-[10px] uppercase tracking-wider text-muted">Barcelona, Spain</span> <h3 class="font-sans font-medium text-base text-ink mt-1">Universitat Oberta de Catalunya (UOC)</h3> <p class="font-mono text-xs text-accent mt-0.5">B.S. Computer Engineering</p> <p class="text-xs text-muted leading-relaxed mt-2.5"> High Distinction (A+) in Graph Theory, Complexity Analysis, and Computer Fundamentals.  
+Thesis: <a href="http://hdl.handle.net/10609/152174" target="_blank" rel="noopener noreferrer" class="text-ink underline decoration-accent/50 hover:text-accent transition-colors"> <em>“AI Agents in Offensive Security”</em> ↗
+</a>  </p> </div><div class="p-5 rounded-2xl bg-surface border border-hairline"> <span class="font-mono text-[10px] uppercase tracking-wider text-muted">Zaragoza, Spain</span> <h3 class="font-sans font-medium text-base text-ink mt-1">Tiempos Modernos</h3> <p class="font-mono text-xs text-accent mt-0.5">CFGS (L5 EQF), Systems Admin</p> <p class="text-xs text-muted leading-relaxed mt-2.5"> Intensive specialization in C Programming, GNU/Linux internals, Unix System Libraries, memory management, pointers, and low-level networking.  </p> </div> </div> </div> <div> <div class="flex flex-wrap items-center justify-between gap-3 mb-4"> <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-muted"> 13 Verified Certifications
+</span> <div class="flex flex-wrap gap-1.5" role="tablist"> <button type="button" class="filter-pill cert-filter active px-2.5 py-1 rounded-full border border-hairline font-mono text-[10px]" data-vendor="all">
+All (13)
+</button> <button type="button" class="filter-pill cert-filter px-2.5 py-1 rounded-full border border-hairline font-mono text-[10px] text-muted" data-vendor="gcp">
+Google Cloud (6)
+</button> <button type="button" class="filter-pill cert-filter px-2.5 py-1 rounded-full border border-hairline font-mono text-[10px] text-muted" data-vendor="aws">
+AWS (3)
+</button> <button type="button" class="filter-pill cert-filter px-2.5 py-1 rounded-full border border-hairline font-mono text-[10px] text-muted" data-vendor="sec">
+Security &amp; Net (4)
+</button> </div> </div> <div class="rounded-2xl bg-surface border border-hairline divide-y divide-hairline overflow-hidden"> <div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="gcp"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2025</span> <span class="text-ink">Google Cloud – Professional Cloud Database Engineer</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">GCP</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="gcp"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2024</span> <span class="text-ink">Google Cloud – Professional Google Workspace Administrator</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">GCP</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="gcp"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2024</span> <span class="text-ink">Google Cloud – Professional Machine Learning Engineer</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">GCP</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="gcp"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2024</span> <span class="text-ink">Google Cloud – Professional Cloud Network Engineer</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">GCP</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="gcp"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2024</span> <span class="text-ink">Google Cloud – Professional Cloud Security Engineer</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">GCP</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="gcp"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2024</span> <span class="text-ink">Google Cloud – Professional Cloud Architect</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">GCP</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="aws"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2023</span> <span class="text-ink">AWS – Certified Solutions Architect Professional</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">AWS</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="aws"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2020</span> <span class="text-ink">AWS – Certified Solutions Architect Associate</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">AWS</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="aws"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2020</span> <span class="text-ink">AWS – Certified Cloud Practitioner</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">AWS</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="sec"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2020</span> <span class="text-ink">Microsoft AZ-900: Microsoft Azure Fundamentals</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">Azure</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="sec"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2020</span> <span class="text-ink">Cisco Certified Network Professional (CCNP)</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">Cisco</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="sec"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2020</span> <span class="text-ink">Network Security Manager</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">COETIC</span> </div><div class="cert-item px-4 py-3 flex items-baseline justify-between gap-3 text-xs sm:text-sm" data-vendor="sec"> <div class="flex items-baseline gap-3"> <span class="font-mono text-[11px] text-accent">2020</span> <span class="text-ink">IS/IT Project Manager</span> </div> <span class="font-mono text-[10px] text-muted shrink-0">CPETIG</span> </div> </div> </div> </div> </div> </section> <!-- =================================================================== --> <!-- 06. EDITORIAL FOOTER                                                --> <!-- =================================================================== --> <footer class="pt-16 sm:pt-24 pb-8 border-t border-hairline reveal"> <div class="flex flex-col md:flex-row md:items-end justify-between gap-8"> <div> <h2 class="font-sans font-medium text-3xl sm:text-5xl tracking-[-0.035em] text-ink leading-[1.06]"> Let&#39;s build something that  <span class="font-serif italic font-normal text-accent">endures.</span> </h2> <div class="flex flex-wrap items-center gap-3 mt-6"> <button id="footer-copy-btn" type="button" class="pill-btn px-4 py-2 rounded-full bg-ink text-canvas text-xs font-medium">
+Copy jpgallardo@gmail.com </button> <a href="mailto:jpgallardo@gmail.com" class="pill-btn px-4 py-2 rounded-full bg-surface border border-hairline text-xs font-medium text-ink">
+Open Mail ↗
+</a> <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" class="pill-btn px-4 py-2 rounded-full bg-surface border border-hairline text-xs font-medium text-accent hover:border-accent/50">
+Download CV (PDF) ↗
+</a> </div> </div> <div class="flex flex-col sm:items-end gap-2 font-mono text-xs text-muted">  <a href="https://github.com/jpgalla" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">
+github.com/jpgalla ↗
+</a> <a href="https://www.linkedin.com/in/juanperezgallardo" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors">
+linkedin.com/in/juanperezgallardo ↗
+</a> <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-ink transition-colors"> jpgalla.github.io/cv.pdf ↗
+</a> </div> </div> <div class="mt-14 pt-6 border-t border-hairline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 font-mono text-[11px] text-muted"> <span>Editorial portfolio · Juan Pérez Gallardo · Built from SSOT</span> <a href="#top" class="hover:text-ink transition-colors">Back to top ↑</a> </div> </footer> </main>    <div id="dossier-drawer" class="drawer-backdrop fixed inset-0 z-50 flex justify-end bg-black/40 backdrop-blur-sm" role="dialog" aria-modal="true" aria-hidden="true"> <div class="drawer-panel w-full max-w-lg bg-surface text-ink h-full overflow-y-auto border-l border-hairline p-6 sm:p-8 flex flex-col justify-between shadow-2xl"> <div> <div class="flex items-center justify-between pb-5 border-b border-hairline"> <span id="drawer-kicker" class="font-mono text-[11px] uppercase tracking-[0.14em] text-accent"></span> <button id="drawer-close" type="button" class="w-8 h-8 rounded-full bg-subtle flex items-center justify-center text-muted hover:text-ink transition-colors cursor-pointer" aria-label="Close dossier">
+×
+</button> </div> <h3 id="drawer-title" class="font-sans font-medium text-2xl sm:text-3xl tracking-[-0.03em] text-ink mt-6 leading-tight"></h3> <p id="drawer-meta" class="font-mono text-xs text-muted mt-2"></p> <div class="mt-6 p-4 rounded-xl bg-subtle border border-hairline"> <span class="font-mono text-[10px] uppercase tracking-widest text-accent block">Measurable Outcome</span> <p id="drawer-outcome" class="text-sm font-medium text-ink mt-1"></p> </div> <div class="mt-6 space-y-4"> <span class="font-mono text-[10px] uppercase tracking-widest text-muted block">Architectural Context</span> <p id="drawer-context" class="text-sm leading-[1.75] text-muted"></p> <ul id="drawer-bullets" class="space-y-2.5 text-sm text-ink/90 leading-relaxed pt-1"></ul> <div id="drawer-ext-wrap" class="pt-2 hidden"> <a id="drawer-ext-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-xs text-accent hover:underline"></a> </div> </div> <div class="mt-7 pt-5 border-t border-hairline"> <span class="font-mono text-[10px] uppercase tracking-widest text-muted block mb-2.5">Core Stack</span> <div id="drawer-stack" class="flex flex-wrap gap-1.5"></div> </div> </div> <div class="mt-8 pt-4 border-t border-hairline flex items-center justify-between font-mono text-[11px] text-muted"> <span>Press ESC to close</span> <button id="drawer-copy-btn" type="button" class="text-ink hover:text-accent transition-colors cursor-pointer">
+Contact about this →
+</button> </div> </div> </div>  <script id="ssot-data" type="application/json">{"email":"jpgallardo@gmail.com","timezone":"Europe/Madrid","briefings":[{"key":"cost","pill_label":"How did he cut cloud costs by 50%?","keywords":["50","cost","blockchain","gitops","sngular","k8s","kubernetes"],"title":"Cutting Operating Costs by 50% with Kubernetes & GitOps","body":"At SNGULAR (2021–2025), Juan re-architected a monolithic blockchain platform into a resilient Kubernetes microservices ecosystem. By introducing multi-platform CI/CD pipelines (Jenkins, GitHub Actions, GitLab CI, Bitbucket Pipelines) and declarative GitOps via FluxCD/ArgoCD, he enabled zero-downtime deployments while reducing operating costs by 50%.","tags":["Kubernetes","GitOps (FluxCD/ArgoCD)","−50% Cost","Zero-Downtime CI/CD"]},{"key":"cuda","pill_label":"Bare metal to CUDA & AI clusters","keywords":["cuda","pytorch","gpu","ml","cnn","bare metal","hpc","ai"],"title":"From Bare Metal Internals to GPU/CUDA & AI Clusters","body":"Juan's infrastructure fluency spans every layer: 14 years of bare-metal racks, Linux kernel/socket tuning, and Lustre/GFS/ZFS storage at WhiteBearSolutions, paired with modern Kubernetes orchestration for Machine Learning pipelines, Convolutional Neural Networks (CNNs), and GPU-accelerated CUDA & PyTorch workloads at SNGULAR.","tags":["Bare Metal & Linux","CUDA & PyTorch","CNNs / HPC","Kubernetes Scheduling"]},{"key":"thesis","pill_label":"Thesis: AI Agents in Offensive Security","keywords":["thesis","offensive","uoc","education","agent","degree","graph"],"title":"B.S. Thesis: “AI Agents in Offensive Security”","body":"Completed as part of his B.S. in Computer Engineering at Universitat Oberta de Catalunya (UOC), Juan's thesis researched leveraging Artificial Intelligence for automated ethical hacking and vulnerability detection. He also earned High Distinction (A+) in Graph Theory, Complexity Analysis, and Computer Fundamentals.","tags":["UOC Computer Engineering","Offensive Security","AI Agents","High Distinction (A+)"],"link":{"label":"Open Thesis Record (hdl.handle.net/10609/152174)","url":"http://hdl.handle.net/10609/152174"}},{"key":"netskope","pill_label":"Netskope NewEdge greenfield work","keywords":["netskope","newedge","edge","greenfield","current","now"],"title":"Netskope NewEdge: Greenfield Global Edge Reliability","body":"Since 2025 as Sr. Staff DevOps Engineer at Netskope, Juan drives the infrastructure architecture and site reliability strategy for a mission-critical greenfield product—integrating it into Netskope's globally distributed NewEdge private cloud with Python/Go self-healing automation and strict Prometheus/Grafana SLOs.","tags":["Netskope NewEdge","Global Edge","Python & Go Tooling","Prometheus / Grafana"]},{"key":"credentials","pill_label":"Full cloud & security credentials","keywords":["cert","gcp","google","aws","credential","cisco","azure","ccnp"],"title":"Multi-Cloud, Network & Security Certifications","body":"Juan holds 6 Google Cloud Professional certifications (Cloud Database, Workspace, ML Engineer, Cloud Network, Cloud Security, Cloud Architect), 3 AWS certifications including Solutions Architect Professional, plus Microsoft AZ-900, Cisco CCNP, Network Security Manager (COETIC), and IS/IT Project Manager (CPETIG).","tags":["6× Google Cloud Pro","AWS SA Professional","Cisco CCNP","Azure & Security"]},{"key":"banking","keywords":["bank","terraform","ansible","cis","nist","40","iac","compliance","policy"],"title":"Automated Policy-as-Code & −40% Provisioning Latency","body":"For major banking infrastructure, Juan designed an automated CIS/NIST security compliance framework using Policy-as-Code to eliminate manual hardening overhead. He also built modular, idempotent Terraform & Ansible libraries across AWS and GCP, cutting provisioning latency by 40% and eliminating configuration drift.","tags":["CIS / NIST","Policy-as-Code","Terraform & Ansible","−40% Provisioning"]},{"key":"storage","keywords":["storage","lustre","zfs","gfs","netapp","linux","kernel","whitebear","mecalux","iam"],"title":"High-Throughput Storage, Linux Internals & IAM","body":"Across 14 years at WhiteBearSolutions (2006–2020) and earlier at Mecalux (2003–2006), Juan architected distributed storage clusters (Lustre, GFS, ZFS, NetApp SAN/NAS), tuned Linux kernels and sockets, managed VMware/KVM/Proxmox, and deployed enterprise OpenLDAP/Kerberos/SAML identity architectures.","tags":["Lustre / GFS / ZFS","NetApp SAN/NAS","Kernel Tuning","OpenLDAP / SAML"]},{"key":"contact","keywords":["contact","email","phone","hire","linkedin","github","reach"],"title":"Direct Contact & Availability","body":"Juan Pérez Gallardo is based in Spain and works remotely worldwide. Reach him directly at jpgallardo@gmail.com, or explore his profiles on GitHub (github.com/jpgalla) and LinkedIn (linkedin.com/in/juanperezgallardo).","tags":["jpgallardo@gmail.com","github.com/jpgalla","Remote Worldwide"]}],"fallback":{"title":"20+ Years of End-to-End Infrastructure Architecture","body":"Juan Pérez Gallardo is a Senior Staff SRE & Infrastructure Architect currently at Netskope. His career bridges bare-metal Linux/networking internals, distributed storage, multi-cloud IaC (AWS/GCP/Azure), Kubernetes/GitOps, and GPU-accelerated AI clusters—backed by 13 certifications and a B.S. in Computer Engineering.","tags":["Senior Staff SRE","20+ Years Experience","Bare Metal to Global Edge"]},"dossiers":{"netskope":{"id":"netskope","col_span":7,"kicker":"01 / GREENFIELD GLOBAL EDGE","title":"Netskope NewEdge Private Cloud","card_summary":"Architecting the foundational integration of a mission-critical greenfield product into Netskope's globally distributed NewEdge network—with Python/Go self-healing automation and strict Prometheus/Grafana SLOs.","card_tags":["Kubernetes","Python / Go","Prometheus & SLOs"],"card_footer_right":"2025 — Present","drawer_title":"Netskope NewEdge Private Cloud","drawer_meta":"Netskope · Sr. Staff DevOps Engineer · 2025 — Present","outcome":"Foundational global edge integration with self-healing reliability and strict SLO observability.","context":"Driving the infrastructure architecture and site reliability strategy for a mission-critical greenfield product, spearheading its integration into Netskope's globally distributed NewEdge private cloud.","bullets":["Orchestrated automated deployments and lifecycle scaling within a highly distributed Kubernetes ecosystem.","Built Python and Go automation tooling enabling self-healing responses to hardware or service degradations.","Designed a high-fidelity Prometheus & Grafana telemetry stack to enforce strict SLOs and optimize edge latency."],"stack":["Kubernetes","NewEdge Cloud","Python","Go","Prometheus","Grafana","SLOs"]},"blockchain":{"id":"blockchain","col_span":5,"kicker":"02 / −50% OPERATING COST","metric":"−50%","title":"Blockchain & Cloud-Native Re-architecture","card_summary":"Migrated a monolithic blockchain platform to resilient Kubernetes microservices with zero-downtime GitOps (FluxCD/ArgoCD).","card_footer_left":"SNGULAR · GitOps","drawer_title":"Monolith to Resilient Kubernetes & GitOps","drawer_meta":"SNGULAR · Cloud Architect, DevOps, SRE · 2021 — 2025","outcome":"50% operating cost reduction and zero-downtime deployments across multi-platform CI/CD.","context":"Re-architected a monolithic blockchain platform into a resilient, cloud-native Kubernetes microservices ecosystem for high-profile enterprise clients.","bullets":["Implemented declarative GitOps workflows using FluxCD and ArgoCD for predictable, zero-downtime releases.","Engineered CI/CD pipelines across Jenkins, GitHub Actions, GitLab CI, and Bitbucket Pipelines.","Overhauled observability with Prometheus and Grafana to track SLOs and accelerate incident resolution."],"stack":["Kubernetes","FluxCD","ArgoCD","Helm","Docker","Jenkins","GitLab CI","GitHub Actions"]},"banking":{"id":"banking","col_span":5,"kicker":"03 / BANKING SCALE","metric":"−40%","title":"Policy-as-Code & Multi-Cloud IaC","card_summary":"Automated CIS/NIST compliance for major banking infrastructure and unified Terraform/Ansible IaC across AWS & GCP.","card_footer_left":"CIS / NIST · Terraform","drawer_title":"Policy-as-Code Compliance & Unified IaC","drawer_meta":"SNGULAR · Lead SRE & Cloud Architect · 2021 — 2025","outcome":"40% reduction in provisioning latency, zero configuration drift, and automated CIS/NIST compliance.","context":"Designed an automated security governance framework for major banking infrastructure alongside modular, idempotent Infrastructure-as-Code libraries across AWS and GCP.","bullets":["Integrated Policy-as-Code compliance (CIS, NIST) directly into delivery pipelines, eliminating manual hardening overhead.","Standardized multi-cloud provisioning with Terraform and Ansible, solving critical configuration drift.","Balanced strict banking security posture with rapid, repeatable infrastructure delivery."],"stack":["Terraform","Ansible","AWS","GCP","CIS / NIST","Policy-as-Code","DevSecOps"]},"ai-security":{"id":"ai-security","col_span":7,"kicker":"04 / AI COMPUTE & RESEARCH","title":"GPU/CUDA Clusters & ","title_em":"“AI Agents in Offensive Security”","card_summary":"Engineered GPU-accelerated Kubernetes scheduling for ML/CNNs (CUDA, PyTorch), paired with UOC Computer Engineering B.S. research on AI-driven ethical hacking and High Distinction (A+) in Graph Theory & Complexity Analysis.","card_tags":["CUDA & PyTorch","CNNs / HPC","UOC B.S. Thesis"],"card_footer_right":"Open Dossier →","drawer_title":"GPU/CUDA Clusters & AI Security Research","drawer_meta":"SNGULAR & Universitat Oberta de Catalunya (UOC)","outcome":"Production GPU/CUDA Kubernetes scheduling + UOC B.S. Thesis on AI-driven ethical hacking.","context":"Combining production AI infrastructure engineering with formal computer science research in algorithmic efficiency and offensive security.","bullets":["Optimized Kubernetes resource scheduling for Machine Learning pipelines, CNNs, and GPU-accelerated CUDA/PyTorch workloads.","Authored B.S. Thesis “AI Agents in Offensive Security” researching automated ethical hacking and vulnerability detection.","Achieved High Distinction (A+) in Graph Theory, Complexity Analysis, and Computer Fundamentals."],"stack":["CUDA","PyTorch","CNNs","HPC","Kubernetes","AI Agents","Offensive Security"],"external_link":{"label":"Read UOC B.S. Thesis (O2 Repository)","url":"http://hdl.handle.net/10609/152174"}}}}</script>  <script>
+    (function () {
+      'use strict';
 
-        #terminal {
-        height: 100%;
+      const dataEl = document.getElementById('ssot-data');
+      const SSOT = dataEl ? JSON.parse(dataEl.textContent || '{}') : {};
+
+      // 1. Theme Toggle (Atelier Terracotta Light / Nocturne Dark)
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById('theme-toggle');
+      const iconSun = document.getElementById('icon-sun');
+      const iconMoon = document.getElementById('icon-moon');
+
+      function applyTheme(isDark) {
+        htmlEl.classList.toggle('dark', isDark);
+        if (iconSun && iconMoon) {
+          iconSun.classList.toggle('hidden', !isDark);
+          iconMoon.classList.toggle('hidden', isDark);
         }
+      }
 
-        #terminal .xterm-screen {
-        height: 100% !important;
-        max-width: 100%;
-        overflow-y: auto;
-        }
+      applyTheme(htmlEl.classList.contains('dark'));
 
-        #terminal .xterm-viewport {
-        background-color: transparent !important;
-        }
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          const nextDark = !htmlEl.classList.contains('dark');
+          applyTheme(nextDark);
+          try { localStorage.setItem('jpg-theme', nextDark ? 'dark' : 'light'); } catch (e) {}
+        });
+      }
 
-        /* Generated Dynamic CSS Code */
-        
-    #terminal {
-      background: #1a1b26; 
-      background: url('background.jpg') center/cover no-repeat fixed; 
-      position: fixed;
-      inset: 0;
-    }
-    .xterm-screen {
-      width:855px!important;
-      background: rgba(22, 33, 62, 0.9);
-      backdrop-filter: blur(5px);
-      padding: 14px 21px 22px 17px;
-      border: 1px solid #478039ff;
-      border-radius: 16px;
-      box-shadow: 0px 0px 2px #021a32;
-      max-height: calc(100vh - 100px);
-    }
-    .terminal {
-      padding: 48px 45px 38px 56px;
-    }
-    .xterm-rows {
-      text-shadow: 0px 0px 4px #c26e25ff;
-    }
-    
-    </style>
-    <script src="https://unpkg.com/xterm@5.2.1/lib/xterm.js"></script>
-    <script src="https://unpkg.com/xterm-addon-fit@0.7.0/lib/xterm-addon-fit.js"></script>
-    <script src="https://unpkg.com/xterm-addon-web-links@0.8.0/lib/xterm-addon-web-links.js"></script>
-    </head>
-    <body>
-    <div id="terminal"></div>
+      // 2. Live Local Clock
+      function updateClock() {
+        try {
+          const formatted = new Intl.DateTimeFormat('en-GB', {
+            timeZone: SSOT.timezone || 'Europe/Madrid',
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: false,
+          }).format(new Date());
+          const el = document.getElementById('cet-clock');
+          if (el) el.textContent = formatted;
+        } catch (e) {}
+      }
+      updateClock();
+      setInterval(updateClock, 15000);
 
-    <script>
-        // CV Terminal Class - Start
-        class CVTerminal {
-        terminal;
-        isAnimating;
-        command;
-        addons;
-        addonsConfig;
-        prompt;
-        promptLength;
-        cursorX;
-        printingFullCV;
-        interrupted;
-        commands;
-        cvSections;
-        cv;
-        currentSectionIndex;
-        animationFrameId;
-
-        constructor(config) {
-            this.config = config;
-            this.initializeProperties();
-            this.installAddons();
-            this.openTerminal(this.config.container);
-            this.fitTerminal();
-            this.registerEvents();
-            this.writeWelcomeMessage();
-        }
-
-        fitTerminal() {
-            const fitAddon = this.addons["FitAddon"];
-            fitAddon && fitAddon.fit();
-        }
-
-        openTerminal(container) {
-            this.terminal.open(container);
-            this.terminal.focus();
-        }
-
-        writeWelcomeMessage() {
-            this.terminal.writeln("Initializing SRE Kernel...");
-            this.terminal.writeln("Welcome to My CV!");
-            this.terminal.writeln("Type 'help' to see available commands.");
-            this.writePrompt();
-        }
-
-        initializeProperties() {
-            this.terminal = new Terminal(this.config.terminal);
-            this.isAnimating = false;
-            this.command = "";
-            this.addons = {};
-            this.addonsConfig = this.config.addons;
-            this.prompt = this.config.cv.prompt;
-            this.promptLength = this.prompt.length;
-            this.cursorX = this.promptLength;
-            this.printingFullCV = false;
-            this.interrupted = false;
-            this.commands = new Set(this.config.cv.commands);
-            this.cvSections = new Set(this.config.cv.cvSections);
-            this.cv = this.config.cv.cv;
-            this.currentSectionIndex = 0;
-            this.animationFrameId = -1;
-        }
-
-        installAddons() {
-            this.addons = {};
-            for (const addon of this.addonsConfig) {
-            const addonConstructor = Object.values(addon.instance)[0];
-            const addonInstance = new addonConstructor();
-            this.addons[addon.instance.name] = addonInstance;
-            this.terminal.loadAddon(addonInstance);
-            if (addon.autoFit) {
-                addonInstance.fit();
-            }
-            }
-        }
-
-        registerEvents() {
-            this.terminal.onKey((event) => this.handleKeyEvent(event));
-            window.addEventListener("resize", () => this.fitTerminal());
-
-            document.addEventListener("click", (event) => {
-            const isTerminalClick = event.composedPath().some((el) => el === this.terminal.element);
-            if (isTerminalClick) {
-                this.terminal.focus();
-            } else if (!isTerminalClick) {
-                this.terminal.blur();
-            }
+      // 3. Scroll-Triggered Reveals
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
             });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+        );
+        reveals.forEach((el) => observer.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // 4. The Architect's Prompt Bar (SSOT-powered)
+      const promptForm = document.getElementById('prompt-form');
+      const promptInput = document.getElementById('prompt-input');
+      const briefingPanel = document.getElementById('briefing-panel');
+      const briefingCard = document.getElementById('briefing-card');
+      const briefingTitle = document.getElementById('briefing-title');
+      const briefingBody = document.getElementById('briefing-body');
+      const briefingLinkWrap = document.getElementById('briefing-link-wrap');
+      const briefingLink = document.getElementById('briefing-link');
+      const briefingTags = document.getElementById('briefing-tags');
+      const briefingClear = document.getElementById('briefing-clear');
+
+      const briefingList = Array.isArray(SSOT.briefings) ? SSOT.briefings : [];
+      const briefingByKey = Object.fromEntries(briefingList.map((b) => [b.key, b]));
+
+      function resolveQuery(raw) {
+        const q = raw.toLowerCase();
+        for (const b of briefingList) {
+          if (Array.isArray(b.keywords) && b.keywords.some((kw) => q.includes(kw.toLowerCase()))) {
+            return b;
+          }
+        }
+        return SSOT.fallback;
+      }
+
+      function showBriefing(data) {
+        if (!data) return;
+        briefingTitle.textContent = data.title;
+        briefingBody.textContent = data.body;
+
+        if (data.link && briefingLinkWrap && briefingLink) {
+          briefingLink.href = data.link.url;
+          briefingLink.textContent = `${data.link.label} ↗`;
+          briefingLinkWrap.classList.remove('hidden');
+        } else if (briefingLinkWrap) {
+          briefingLinkWrap.classList.add('hidden');
         }
 
-        handleKeyEvent({ key, domEvent }) {
-            const isCtrlC = domEvent.ctrlKey && domEvent.key.toLowerCase() === "c";
-            const isPrintable = !domEvent.altKey && !domEvent.ctrlKey && !domEvent.metaKey;
+        briefingTags.innerHTML = (data.tags || [])
+          .map((t) => `<span class="px-2.5 py-1 rounded-full bg-subtle font-mono text-[10px] text-muted">${t}</span>`)
+          .join('');
+        briefingPanel.classList.add('is-open');
+        briefingCard.classList.remove('briefing-animate');
+        void briefingCard.offsetWidth;
+        briefingCard.classList.add('briefing-animate');
+      }
 
-            const KEYCODE = {
-            Backspace: "Backspace",
-            Enter: "Enter",
-            ArrowUp: "ArrowUp",
-            ArrowDown: "ArrowDown",
-            ArrowLeft: "ArrowLeft",
-            ArrowRight: "ArrowRight",
-            };
+      if (promptForm) {
+        promptForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const val = promptInput.value.trim();
+          if (!val) return;
+          showBriefing(resolveQuery(val));
+        });
+      }
 
-            if (this.isAnimating && isCtrlC) {
-            return this.interruptAnimation();
-            }
-            if (this.isAnimating) return;
+      document.querySelectorAll('.prompt-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          const key = pill.getAttribute('data-query');
+          promptInput.value = pill.textContent.trim();
+          showBriefing(briefingByKey[key] || SSOT.fallback);
+        });
+      });
 
-            switch (domEvent.key) {
-            case KEYCODE.Backspace:
-                this.handleBackspace();
-                break;
-            case KEYCODE.Enter:
-                this.handleReturn();
-                break;
-            case KEYCODE.ArrowUp:
-            case KEYCODE.ArrowDown:
-            case KEYCODE.ArrowLeft:
-            case KEYCODE.ArrowRight:
-                break;
-            default:
-                if (isPrintable) {
-                this.handleInput(key);
-                }
-            }
+      if (briefingClear) {
+        briefingClear.addEventListener('click', () => {
+          briefingPanel.classList.remove('is-open');
+          promptInput.value = '';
+        });
+      }
+
+      // 5. Slide-Over Editorial Dossier Drawer
+      const drawer = document.getElementById('dossier-drawer');
+      const drawerClose = document.getElementById('drawer-close');
+      const dKicker = document.getElementById('drawer-kicker');
+      const dTitle = document.getElementById('drawer-title');
+      const dMeta = document.getElementById('drawer-meta');
+      const dOutcome = document.getElementById('drawer-outcome');
+      const dContext = document.getElementById('drawer-context');
+      const dBullets = document.getElementById('drawer-bullets');
+      const dExtWrap = document.getElementById('drawer-ext-wrap');
+      const dExtLink = document.getElementById('drawer-ext-link');
+      const dStack = document.getElementById('drawer-stack');
+
+      function openDrawer(id) {
+        const d = SSOT.dossiers && SSOT.dossiers[id];
+        if (!d || !drawer) return;
+        dKicker.textContent = d.kicker;
+        dTitle.textContent = d.drawer_title;
+        dMeta.textContent = d.drawer_meta;
+        dOutcome.textContent = d.outcome;
+        dContext.textContent = d.context;
+        dBullets.innerHTML = (d.bullets || [])
+          .map((b) => `<li class="flex gap-2.5"><span class="text-accent font-mono">→</span><span>${b}</span></li>`)
+          .join('');
+        if (d.external_link && dExtWrap && dExtLink) {
+          dExtLink.href = d.external_link.url;
+          dExtLink.textContent = `${d.external_link.label} ↗`;
+          dExtWrap.classList.remove('hidden');
+        } else if (dExtWrap) {
+          dExtWrap.classList.add('hidden');
         }
+        dStack.innerHTML = (d.stack || [])
+          .map((s) => `<span class="px-2.5 py-1 rounded-full bg-subtle font-mono text-[11px] text-ink">${s}</span>`)
+          .join('');
+        drawer.classList.add('is-open');
+        drawer.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
 
-        stopAnimation() {
-            this.interrupted = false;
-            this.isAnimating = false;
-            cancelAnimationFrame(this.animationFrameId);
-            this.resetFullCV();
+      function closeDrawer() {
+        if (!drawer) return;
+        drawer.classList.remove('is-open');
+        drawer.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.dossier-card').forEach((card) => {
+        card.addEventListener('click', () => openDrawer(card.getAttribute('data-dossier')));
+      });
+
+      if (drawerClose) drawerClose.addEventListener('click', closeDrawer);
+      if (drawer) {
+        drawer.addEventListener('click', (e) => {
+          if (e.target === drawer) closeDrawer();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeDrawer();
+      });
+
+      // 6. Career Ledger Accordions
+      document.querySelectorAll('.ledger-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const body = btn.nextElementSibling;
+          const icon = btn.querySelector('.ledger-icon');
+          const isOpen = body.classList.toggle('is-open');
+          btn.setAttribute('aria-expanded', String(isOpen));
+          if (icon) {
+            icon.textContent = isOpen ? '−' : '+';
+            icon.classList.toggle('text-accent', isOpen);
+            icon.classList.toggle('text-muted', !isOpen);
+          }
+        });
+      });
+
+      // 7. Capability Index Filter
+      const capBtns = document.querySelectorAll('.cap-filter');
+      const capGroups = document.querySelectorAll('.cap-group');
+      capBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-cap');
+          capBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          capGroups.forEach((g) => {
+            g.style.display = target === 'all' || g.getAttribute('data-cap') === target ? '' : 'none';
+          });
+        });
+      });
+
+      // 8. Certifications Vendor Filter
+      const certBtns = document.querySelectorAll('.cert-filter');
+      const certItems = document.querySelectorAll('.cert-item');
+      certBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const vendor = btn.getAttribute('data-vendor');
+          certBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          certItems.forEach((item) => {
+            item.style.display = vendor === 'all' || item.getAttribute('data-vendor') === vendor ? '' : 'none';
+          });
+        });
+      });
+
+      // 9. One-Click Email Copy + Toast
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+
+      function copyEmail() {
+        const email = SSOT.email || 'jpgallardo@gmail.com';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).catch(() => {});
+        } else {
+          try {
+            const ta = document.createElement('textarea');
+            ta.value = email;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+          } catch (e) {}
         }
-
-        handleBackspace() {
-            if (this.cursorX > this.promptLength) {
-            this.terminal.write("\b \b");
-            this.cursorX--;
-            this.command = this.command.slice(0, -1);
-            }
+        if (toast) {
+          clearTimeout(toastTimer);
+          toast.classList.add('is-shown');
+          toastTimer = setTimeout(() => toast.classList.remove('is-shown'), 2500);
         }
+      }
 
-        handleReturn() {
-            this.terminal.writeln("");
-            this.handleCommand();
-            this.command = "";
-            this.cursorX = this.promptLength;
-            if (!this.isAnimating) {
-            this.writePrompt();
-            }
-        }
-
-        handleInput(key) {
-            this.terminal.write(key);
-            this.command += key;
-            this.cursorX++;
-        }
-
-        writePrompt() {
-            this.terminal.write(this.prompt);
-        }
-
-        handleCommand() {
-            const trimmedCommand = this.command.trim();
-
-            if (this.commands.has(trimmedCommand)) {
-            switch (trimmedCommand) {
-                case "help":
-                this.writeHelp();
-                break;
-                case "fullcv":
-                this.startFullCV();
-                break;
-                
-                // --- NUEVO: Implementación de comandos nuevos ---
-                case "clear":
-                    this.terminal.clear();
-                    break;
-                case "pdf":
-                    this.terminal.writeln("📄 Opening PDF version in new tab...");
-                    // IMPORTANTE: Asegúrate de tener un archivo 'cv.pdf' en la misma carpeta
-                    window.open('cv.pdf', '_blank'); 
-                    break;
-                case "sudo":
-                    this.terminal.writeln("🔒 Permission denied: You need a good job offer to gain root access! 😉");
-                    break;
-                // -----------------------------------------------
-
-                default:
-                this.writeSection(trimmedCommand);
-            }
-            } else {
-            this.terminal.writeln("💡 Command not recognized: " + trimmedCommand + "!");
-            this.terminal.writeln("Type 'help' to see available commands.");
-            }
-        }
-
-        writeHelp() {
-            let helpText = "\n  AVAILABLE COMMANDS:\n\n";
-            for (const cmd of this.commands) {
-            helpText += "- " + cmd + "\n";
-            }
-
-            this.isAnimating = true;
-            this.animateTyping(helpText, 0, () => {
-            this.isAnimating = false;
-            this.writePrompt();
-            });
-        }
-
-        startFullCV() {
-            this.printingFullCV = true;
-            this.handleFullCVCommand();
-        }
-
-        writeSection(sectionName) {
-            const section = "\n  " + sectionName.toUpperCase();
-            this.terminal.writeln(section);
-            const commandInfo = "\r\n" + this.cv[sectionName].join('\n');
-
-            if (this.interrupted) return;
-
-            this.isAnimating = true;
-            this.animateTyping(commandInfo, 0, () => {
-            this.isAnimating = false;
-            if (this.printingFullCV) {
-                this.handleFullCVCommand();
-            } else {
-                this.writePrompt();
-            }
-            });
-        }
-
-        handleFullCVCommand() {
-            const cvSectionsArray = Array.from(this.cvSections);
-
-            if (this.currentSectionIndex >= cvSectionsArray.length) {
-            this.resetFullCV();
-            this.writePrompt();
-            } else {
-            this.printingFullCV = true;
-            const command = cvSectionsArray[this.currentSectionIndex];
-            this.currentSectionIndex++;
-            this.writeSection(command);
-            }
-        }
-
-        resetFullCV() {
-            this.currentSectionIndex = 0;
-            this.printingFullCV = false;
-        }
-
-        animateTyping(text, pos, callback) {
-            if (this.interrupted) {
-            return this.stopAnimation();
-            }
-
-            if (pos < text.length) {
-            this.terminal.write(text.charAt(pos));
-            if (text.charAt(pos) === "\n") {
-                this.terminal.write("\r");
-            }
-            this.animationFrameId = requestAnimationFrame(() =>
-                this.animateTyping(text, pos + 1, callback)
-            );
-            } else {
-            this.terminal.writeln("\r");
-            this.isAnimating = false;
-            callback && callback();
-            }
-        }
-
-        interruptAnimation() {
-            this.stopAnimation();
-            this.terminal.write("\r\n\nInterrupted\r\n\n");
-            this.writePrompt();
-        }
-    }
-
-// Initialize the terminal 
-window.onload = () => {
-     
-  const addonsConfig = [
-    { instance: FitAddon, autoFit: true },
-    { instance: WebLinksAddon },
-  ];
-
-  const terminalSettings = {
-  "fontSize": 13,
-  "fontFamily": "'JetBrains Mono', monospace",
-  "cursorStyle": "block",
-  "cursorBlink": true,
-  "theme": {
-    "background": "#16213e",
-    "foreground": "#87c9a7ff",
-    "cursor": "#486148ff"
-  },
-  "cols": 100,
-  "rows": 40
-};
-
-const cvInteraction = {
-  commands: [
-    "help",
-    "fullcv",
-    "clear",
-    "pdf",
-    "sudo",
-    "name",
-    "role",
-    "contact",
-    "summary",
-    "experience",
-    "skills",
-    "achievements",
-    "projects",
-    "education",
-    "certifications"
-  ],
-  cvSections: [
-    "name",
-    "role",
-    "contact",
-    "summary",
-    "experience",
-    "skills",
-    "achievements",
-    "education",
-    "certifications"
-  ],
-  cv: {
-    name: [
-      "Juan Perez Gallardo"
-    ],
-    role: [
-      "Senior Staff Site Reliability Engineer (SRE) | Infrastructure Architect"
-    ],
-    contact: [
-      "📧 jpgallardo@gmail.com"
-    ],
-    summary: [
-      "Senior Staff SRE and Infrastructure Architect with 20+ years of experience designing secure, resilient, and scalable systems.",
-      "Currently driving engineering strategy for high-stakes greenfield products, focusing on advanced observability and deep integration within proprietary infrastructure.",
-      "Specialized in bridging software engineering with systems internals (Linux, TCP/IP) and modern cloud-native practices."
-    ],
-    experience: [
-      "--------------------------------------------------",
-      "2025 – Present | NETSKOPE - Sr. Staff DevOps Engineer",
-      " * Orchestrating the integration of new product services into the Netskope NewEdge private cloud.",
-      " * Designing a high-fidelity monitoring ecosystem (Prometheus, Grafana) for latency optimization.",
-      " * Ensuring product stability across diverse operating systems and hardware architectures.",
-      "",
-      "2021 – 2025 | SNGULAR - Cloud Architect, DevOps, SRE",
-      " * Re-engineered legacy monoliths into resilient Kubernetes microservices clusters.",
-      " * Implemented self-healing mechanisms and GitOps workflows (50% cost reduction).",
-      " * Architected idempotent infrastructure using Terraform and Ansible.",
-      "",
-      "2020 – 2021 | ACCENTURE - Cloud Transformation Associate Manager",
-      " * Orchestrated complex migrations of mission-critical applications (AWS/Azure/GCP).",
-      " * Defined reliability standards based on Well-Architected Framework.",
-      " * Led capacity planning and auto-scaling strategies.",
-      "",
-      "2006 – 2020 | WHITEBEARSOLUTIONS - Tech Lead & Senior Solution Architect",
-      " * Engineered Linux-based appliances for Storage, Backup, and Identity Management.",
-      " * Directed 24/7 Managed Services and Incident Management protocols.",
-      " * Performed deep systems engineering: Linux kernel tuning and TCP/IP stack optimization.",
-      "",
-      "2003 – 2006 | MECALUX - System and Network Security Administrator",
-      " * Managed Unix, Solaris, and Linux systems for industrial environments."
-    ],
-    skills: [
-      "--------------------------------------------------",
-      "SYSTEMS & NETWORK:",
-      " * Linux Internals, TCP/IP, BGP, Kernel Tuning",
-      " * HPC Basics, Bare Metal, DNS, HTTP/S",
-      "",
-      "CLOUD NATIVE & SRE:",
-      " * Kubernetes (K8s), Helm, Docker",
-      " * GitOps (FluxCD/ArgoCD), Terraform, Ansible",
-      "",
-      "OBSERVABILITY & SECURITY:",
-      " * Prometheus, Grafana, Loki, Distributed Tracing",
-      " * PKI, TLS/SSL, Firewall Hardening, Identity Mgmt (LDAP/SAML)",
-      "",
-      "PROGRAMMING:",
-      " * Python, Bash, C, Java, Distributed Systems Architecture"
-    ],
-    achievements: [
-      " * Re-architected a monolithic blockchain platform into a resilient Kubernetes microservices ecosystem.",
-      " * Designed an automated security compliance framework (CIS, NIST) integrating policy-as-code.",
-      " * Engineered a unified IaC strategy reducing provisioning latency by 40%."
-    ],
-    projects: [
-      "Please refer to 'achievements' or 'experience' sections."
-    ],
-    education: [
-      " * B.S. Computer Engineering | Universitat Oberta de Catalunya",
-      "   (High Distinction in Graph Theory & Complexity Analysis)",
-      "",
-      " * Associate Degree Systems Admin | Tiempos Modernos",
-      "   (Specialization in C Programming & Linux Internals)"
-    ],
-    certifications: [
-      " * Google Cloud - Professional Cloud Database Engineer (2025)",
-      " * Google Cloud - Professional Machine Learning Engineer (2024)",
-      " * Google Cloud - Professional Cloud Network Engineer (2024)",
-      " * Google Cloud - Professional Cloud Security Engineer (2024)",
-      " * Google Cloud - Professional Cloud Architect (2024)",
-      " * AWS - Certified Solutions Architect Professional (2023)",
-      " * Cisco Certified Network Professional (CCNP) (2020)"
-    ]
-  },
-  prompt: "juan@cvterminal:~$ "
-};
-
-
-  const terminalConfigurations = {
-    terminal: terminalSettings,
-    cv: cvInteraction,
-    addons: addonsConfig,
-    container: document.querySelector("#terminal"),
-    };
-   
-    new CVTerminal(terminalConfigurations);
-}
-    </script>
-    </body>
-</html>
+      ['hero-copy-btn', 'footer-copy-btn', 'drawer-copy-btn'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', copyEmail);
+      });
+    })();
+  </script>  </body></html>
